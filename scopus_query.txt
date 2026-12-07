@@ -1,0 +1,26 @@
+TITLE-ABS-KEY (
+    hajj OR umrah OR umra OR "hajj rituals" OR pilgrim*
+    OR makkah OR mecca OR "makkah al-mukarramah"
+    OR muzdalifah OR jamarat OR "masjid al-haram"
+    OR "al-madinah al-munawwarah"
+    OR ( ( madinah OR medina OR mina OR arafat OR arafah
+           OR "grand mosque" OR "holy mosque" OR "holy sites"
+           OR "prophet's mosque" )
+         AND ( saudi OR hijaz OR hejaz OR hajj OR umrah OR pilgrim* ) ) )
+AND TITLE-ABS-KEY (
+    sustainab* OR "carbon footprint" OR "greenhouse gas*"
+    OR "waste management" OR "solid waste" OR "water management"
+    OR "renewable energy" OR "air quality" OR "life cycle assessment"
+    OR "circular economy" OR "eco-friendly" OR "environmental impact"
+    OR pollut* OR "climate change" OR "climate adaptation" OR flood*
+    OR "heat stress" OR "urban heat" OR "water quality" OR wastewater
+    OR "waste water" OR sewage OR groundwater OR "water demand"
+    OR "water scarcity" OR desalination OR "heavy metal*"
+    OR "particulate matter" OR "pm2.5" OR "pm10" OR "solar energy"
+    OR photovoltaic* OR "energy consumption" OR "energy efficiency"
+    OR "environmental monitoring" OR "land use" OR "land cover"
+    OR biodiversity OR ecolog* OR "noise pollution"
+    OR "resource efficiency" OR decarboni* OR "net zero"
+    OR "green building" OR "waste-to-energy" )
+AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "re" ) )
+AND ( LIMIT-TO ( LANGUAGE , "English" ) )
